@@ -1,0 +1,73 @@
+Quest Format - Explained
+ 0:
+  Name: Quest name here.
+  Start_Info: Do this quest.
+  Finish_Info: Well done.
+  Rewards:
+    Money: 100
+    Item:
+      Item_ID: 17
+      Display_Name: Any name but this is Birch Wood
+      Amount: 1
+      Durability: 2
+  Objectives:
+   0:
+      Type: Shear
+      Display_Name: 
+      Objective_ID: Any shearable creature, sheep and mooshrooms right now.
+      Amount: 
+    1:
+      Type: Gather
+      Item:
+        Item_ID: 
+        Display_Name: 
+        Amount: 
+        Durability: 
+    2:
+      Type: Block_Place
+      Display_Name:
+      Durability: 
+      Objective_ID: 
+      Amount: 
+    3:
+      Type: Block_Destroy
+      Display_Name: 
+      Durability:
+      Objective_ID: 
+      Amount: 
+    4:
+      Type: Block_Damage
+      Display_Name: 
+      Durability:
+      Objective_ID: 
+      Amount: 
+    5:
+      Type: Kill
+      Display_Name: 
+      Objective_ID: creature name, player name, or just players for any player.
+      Amount: 
+    6:
+      Type: Fish
+      Display_Name: 
+      Objective_ID: (Can be fish or any creature like creeper, cow, skeleton, etc..)
+      Amount: 
+    7:
+      Type: Bucke_Fill
+      Display_Name: 
+      Objective_ID: (Can be milk, lava, and water)
+      Amount: 
+    8:
+      Type: Plant
+      Display_Name: 
+      Objective_ID: (Anything that can be planted in tilled soil) 
+      Amount:
+    9:
+      Type: Till
+      Display_Name: 
+      Objective_ID: till 
+      Amount:
+    10:
+      Type: Switch
+      Display_Name: 
+      Objective_ID: (Any switchable item like levers, wooden doors, stone buttons, trap doors) 
+      Amount:
