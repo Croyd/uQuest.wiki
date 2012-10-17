@@ -1,0 +1,118 @@
+Quest Examples
+ 0:
+   Name: I need you to shear some sheep and get me some white wool.
+   Start_Info: Shear sheep and get me that wool.
+   Finish_Info: Thanks much!
+   Rewards:
+     Money: 1000
+   Objectives:
+     0:
+       Type: Shear
+       Display_Name: Sheared Sheep
+       Objective_ID: sheep
+       Amount: 10
+     1:
+       Type: Gather
+       Item:
+         Item_ID: 35
+         Display_Name: White Wool
+         Amount: 20
+         Durability: 0
+ 1:
+   Name: I need you to milk some cows.
+   Start_Info: Milk some cows.
+   Finish_Info: Thanks much!
+   Rewards:
+     Money: 3000
+   Objectives:
+     0:
+       Type: Fill_Bucket
+       Display_Name: Milked Cows
+       Objective_ID: milk
+       Amount: 5
+     1:
+       Type: Gather
+       Item:
+         Item_ID: 335
+         Display_Name: Milk Buckets
+         Amount: 5
+         Durability: 0
+ 2:
+   Name: I need you to catch me some fish.
+   Start_Info: Go Fishing!
+   Finish_Info: Thanks much!
+   Rewards:
+     Money: 600
+   Objectives:
+     0:
+       Type: Fish
+       Display_Name: Caught Fish
+       Objective_ID: fish
+       Amount: 5
+     1:
+       Type: Gather
+       Item:
+         Item_ID: 349
+         Display_Name: Raw Fish
+         Amount: 5
+         Durability: 0
+ 3:
+   Name: I need some land tilled.
+   Start_Info: Till the land!
+   Finish_Info: Thanks much!
+   Rewards:
+     Money: 100
+   Objectives:
+     0:
+       Type: Till
+       Display_Name: Tilled Land
+       Objective_ID: till
+       Amount: 10
+ 4:
+   Name: I need you to plant some seeds.
+   Start_Info: Start seeding!
+   Finish_Info: Thanks much!
+   Rewards:
+     Money: 150
+   Objectives:
+     0:
+       Type: Plant
+       Display_Name: Seeds Planted
+       Objective_ID: 295
+       Amount: 10
+ 5:
+   Name: I need you to plant some pumpkin seeds.
+   Start_Info: Start seeding!
+   Finish_Info: Thanks much!
+   Rewards:
+     Money: 150
+   Objectives:
+     0:
+       Type: Plant
+       Display_Name: Pumpkin Seeds Planted
+       Objective_ID: 361
+       Amount: 10
+ 6:
+   Name: I need you to plant some melon seeds.
+   Start_Info: Start seeding!
+   Finish_Info: Thanks much!
+   Rewards:
+     Money: 200
+   Objectives:
+     0:
+       Type: Plant
+       Display_Name: Seeds Planted
+       Objective_ID: 362
+       Amount: 10
+ 7:
+   Name: Switch Levers!
+   Start_Info: Switchs are fun! Switch them!
+   Finish_Info: Fun stuff!
+   Rewards:
+     Money: 150
+   Objectives:
+     0:
+       Type: Switch
+       Display_Name: Levers Toggled
+       Objective_ID: 69
+       Amount: 25
