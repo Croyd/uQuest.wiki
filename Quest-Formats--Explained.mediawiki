@@ -72,16 +72,9 @@ Quest Format - Explained
       Objective_ID: (Any switchable item like levers, wooden doors, stone buttons, trap doors) 
       Amount:
     11:
-      Name: I need an iron axe enchanted with Unbreaking II
-      Start_Info: Get to it!
-      Finish_Info: Thanks much!
-      Rewards:
-       Money: 3000
-      Objectives:
-        0:
-          Type: Enchant
-          Display_Name: Just put the item name here
-          Objective_ID: Enchantment name here
-          Level: Enchant level here 1,2,3,4,5
-          Amount: amount to enchant
-          Item_ID: Id of the item to be enchanted
+      Type: Enchant
+      Display_Name: Just put the item name here
+      Objective_ID: Enchantment name here
+      Level: Enchant level here 1,2,3,4,5
+      Amount: amount to enchant
+      Item_ID: Id of the item to be enchanted
