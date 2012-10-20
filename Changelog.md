@@ -1,3 +1,7 @@
+2.5.2
+ * Added - New Quest Type Enchant.
+ * Fixed - Quests not checking durability correctly.
+ * Fixed - Quests not recognizing some blocks that are placed.
 2.4.0
  * Added - Quests will send a message to a player when they damage, break, destroy, place, or kill.
   - Example: break a block and it will say Block Destroyed 1/10
