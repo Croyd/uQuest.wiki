@@ -117,7 +117,7 @@ Quest Examples
        Objective_ID: 69
        Amount: 25
  8:
-   Name: I need an iron axe enchanted with Unbreaking II
+   Name: I need an Iron Helmet enchanted with Aqua Affinity I
    Start_Info: Get to it!
    Finish_Info: Thanks much!
    Rewards:
