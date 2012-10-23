@@ -52,9 +52,9 @@ Quest Format - Explained
       Objective_ID: (Can be fish or any creature like creeper, cow, skeleton, etc..)
       Amount: 
     7:
-      Type: Bucke_Fill
+      Type: Bucket_Fill
       Display_Name: 
-      Objective_ID: (Can be milk, lava, and water)
+      Objective_ID: (Can be milk, lava, water, and soup)
       Amount: 
     8:
       Type: Plant
