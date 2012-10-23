@@ -1,3 +1,8 @@
+2.6.1
+ * Added - New Quest Type Dye.
+ * Added - Modified fill bucket Objective for Milking a Mooshroom for Mushroom Soup
+   - Note: Objective_ID would be soup.
+
 2.5.3
  * Fixed - A few quests in the Quests.yml
  * Fixed - Log block checks now work with sideways blocks too.
