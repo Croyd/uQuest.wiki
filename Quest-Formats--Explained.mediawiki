@@ -78,3 +78,8 @@ Quest Format - Explained
       Level: Enchant level here 1,2,3,4,5
       Amount: amount to enchant
       Item_ID: Id of the item to be enchanted
+    12:
+      Type: Dye
+      Display_Name: Name would be 'Sheep Dyed'
+      Objective_ID: Objective ID would be the Dye Data value for pink it would be 351,9
+      Amount: 5
